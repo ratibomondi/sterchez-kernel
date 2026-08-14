@@ -1,0 +1,28 @@
+backend:
+  name: git-gateway
+  branch: main
+
+media_folder: "public/uploads"
+public_folder: "/uploads"
+
+collections:
+  - name: "dogs"
+    label: "Dogs For Sale"
+    folder: "content/dogs"
+    create: true
+    fields:
+      - {label: "Puppy Name", name: "title", widget: "string"}
+      - {label: "Breed / Type", name: "breed", widget: "string"}
+      - {label: "Price", name: "price", widget: "string"}
+      - {label: "Age", name: "age", widget: "string"}
+      - {label: "Picture", name: "image", widget: "image"}
+      - {label: "Description", name: "description", widget: "markdown"}
+
+  - name: "gallery"
+    label: "Fun Moments & Updates"
+    folder: "content/gallery"
+    create: true
+    fields:
+      - {label: "Title", name: "title", widget: "string"}
+      - {label: "Photo", name: "image", widget: "image"}
+      - {label: "Date", name: "date", widget: "date"}
